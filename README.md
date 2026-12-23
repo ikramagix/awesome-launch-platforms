@@ -39,6 +39,7 @@
 * [There’s An AI For That](https://theresanai.com) – Submit your AI product for discovery.
 * [Futurepedia](https://www.futurepedia.io) – AI tools aggregator with launch listings.
 * [Productivity Directory](https://productivity.directory) – Find Productivity Tools
+* [Stepthrough](https://learn.ynteractive.com/content/ai-tools) – Free, reviewed AI tools directory with hands-on lessons.
 
 
 ---
